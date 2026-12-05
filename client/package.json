@@ -8,7 +8,7 @@
   "homepage": "https://openplatform.dbc.dk",
   "description": "",
   "dependencies": {
-    "socketcluster-client": "^5.3.1"
+    "socketcluster-client": "^21.0.0"
   },
   "scripts": {
     "build": "npx browserify dbc_openplatform.js -s dbcOpenPlatform | npx uglifyjs | cat > dbc_openplatform.min.js"
